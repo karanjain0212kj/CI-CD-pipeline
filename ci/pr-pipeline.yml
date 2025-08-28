@@ -17,6 +17,7 @@ resources:
     states:
       - OPEN
 
+wqw
 jobs:
 - name: build-spring-boot
   plan:
